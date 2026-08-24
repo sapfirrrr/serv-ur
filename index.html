@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Сервис на Урожайной — автосервис в Иркутске</title>
+    <meta name="description" content="Автосервис «Сервис на Урожайной» в Иркутске. Честный ремонт, запчасти, диагностика. Работаем с 2010 года.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ШАПКА -->
+    <header class="header" id="header">
+        <div class="container header__inner">
+            <a href="#" class="logo">
+                <img src="./logo.jpg" alt="Логотип автосервиса на Урожайной" class="logo__img">
+                <span class="logo__text">Сервис <strong>на Урожайной</strong></span>
+            </a>
+
+            <nav class="nav" id="nav">
+                <ul class="nav__list">
+                    <li><a href="#services" class="nav__link">Услуги</a></li>
+                    <li><a href="#about" class="nav__link">О сервисе</a></li>
+                    <li><a href="#reviews" class="nav__link">Отзывы</a></li>
+                    <li><a href="#contacts" class="nav__link">Контакты</a></li>
+                </ul>
+                <a href="#booking" class="btn btn--primary nav__btn">Записаться</a>
+            </nav>
+
+            <button class="burger" id="burger" aria-label="Меню">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- ГЛАВНЫЙ ЭКРАН -->
+    <section class="hero" id="hero">
+        <div class="hero__bg">
+            <div class="hero__glow hero__glow--1"></div>
+            <div class="hero__glow hero__glow--2"></div>
+        </div>
+        <div class="container hero__inner">
+            <p class="hero__badge">🛠️ Автосервис в Иркутске · с 2010 года</p>
+            <h1 class="hero__title">
+                Ремонт, который<br>
+                <span class="hero__title-accent">можно доверить</span><br>
+                Сервису на Урожайной
+            </h1>
+            <p class="hero__subtitle">
+                Мы не просто чиним машины — мы делаем это так, будто ремонтируем собственный автомобиль.
+                Прозрачные цены, честная диагностика и гарантия до 2 лет.
+            </p>
+            <div class="hero__actions">
+                <a href="#booking" class="btn btn--primary btn--lg">Записаться онлайн</a>
+                <a href="#services" class="btn btn--ghost btn--lg">Смотреть услуги</a>
+            </div>
+            <div class="hero__stats">
+                <div class="stat">
+                    <span class="stat__num" data-count="14">0</span>
+                    <span class="stat__label">лет опыта</span>
+                </div>
+                <div class="stat">
+                    <span class="stat__num" data-count="12500">0</span>
+                    <span class="stat__label">довольных клиентов</span>
+                </div>
+                <div class="stat">
+                    <span class="stat__num" data-count="30">0</span>
+                    <span class="stat__label">марок авто</span>
+                </div>
+                <div class="stat">
+                    <span class="stat__num" data-count="24">0</span>
+                    <span class="stat__label">мес. гарантии</span>
+                </div>
+            </div>
+        </div>
+        <div class="hero__scroll">
+            <span>Листайте вниз</span>
+            <div class="hero__scroll-icon">↓</div>
+        </div>
+    </section>
+
+    <!-- УСЛУГИ -->
+    <section class="section services" id="services">
+        <div class="container">
+            <div class="section__header">
+                <span class="section__tag">// Наши услуги</span>
+                <h2 class="section__title">Что мы делаем</h2>
+                <p class="section__subtitle">Полный спектр работ по ремонту и обслуживанию автомобилей любых марок</p>
+            </div>
+
+            <div class="services__grid">
+                <div class="service-card">
+                    <div class="service-card__icon">🔧</div>
+                    <h3 class="service-card__title">Диагностика</h3>
+                    <p class="service-card__text">Компьютерная диагностика всех систем, проверка ходовой, электрики и двигателя. Выдаём отчёт и рекомендации.</p>
+                    <span class="service-card__price">от 500 ₽</span>
+                </div>
+                <div class="service-card">
+                    <div class="service-card__icon">⚙️</div>
+                    <h3 class="service-card__title">Двигатель</h3>
+                    <p class="service-card__text">Капитальный ремонт, замена ГРМ, маслосъёмных колпачков, прокладок. Соблюдаем регламент производителя.</p>
+                    <span class="service-card__price">от 3000 ₽</span>
+                </div>
+                <div class="service-card">
+                    <div class="service-card__icon">🛞</div>
+                    <h3 class="service-card__title">Ходовая часть</h3>
+                    <p class="service-card__text">Замена стоек, рычагов, сайлентблоков, ШРУСов, подшипников. Сход-развал на современном стенде.</p>
+                    <span class="service-card__price">от 1500 ₽</span>
+                </div>
+                <div class="service-card">
+                    <div class="service-card__icon">🔋</div>
+                    <h3 class="service-card__title">Электрика</h3>
+                    <p class="service-card__text">Поиск утечек тока, ремонт проводки, установка сигнализаций, доп. оборудования. Работаем с любыми схемами.</p>
+                    <span class="service-card__price">от 800 ₽</span>
+                </div>
+                <div class="service-card">
+                    <div class="service-card__icon">🧊</div>
+                    <h3 class="service-card__title">Кондиционеры</h3>
+                    <p class="service-card__text">Заправка фреоном, диагностика герметичности, замена компрессора и радиатора. Выезд на место — бесплатно.</p>
+                    <span class="service-card__price">от 1200 ₽</span>
+                </div>
+                <div class="service-card">
+                    <div class="service-card__icon">🔩</div>
+                    <h3 class="service-card__title">ТО и расходники</h3>
+                    <p class="service-card__text">Замена масла, фильтров, колодок, тормозной жидкости. Используем только проверенные бренды.</p>
+                    <span class="service-card__price">от 700 ₽</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- О СЕРВИСЕ -->
+    <section class="section about" id="about">
+        <div class="container about__inner">
+            <div class="about__content">
+                <span class="section__tag">// О нашем сервисе</span>
+                <h2 class="section__title">Автосервис, где вам не навяжут лишнего</h2>
+                <p class="about__text">
+                    «Сервис на Урожайной» начинался с маленького гаража на окраине Иркутска. Сегодня это полный цикл ремонта
+                    для любых марок автомобилей — от отечественной классики до премиальных иномарок.
+                </p>
+                <p class="about__text">
+                    Наш принцип: <strong>делаем так, как сделали бы для себя</strong>. Вы всегда можете присутствовать
+                    при ремонте, задавать вопросы и контролировать процесс. Все запчасти согласуем до установки,
+                    фиксируем цены в договоре.
+                </p>
+
+                <ul class="about__features">
+                    <li class="about__feature">
+                        <span class="about__feature-icon">✅</span>
+                        <div>
+                            <strong>Прозрачная смета</strong>
+                            <p>Цена не изменится после начала работ — фиксируем в договоре.</p>
+                        </div>
+                    </li>
+                    <li class="about__feature">
+                        <span class="about__feature-icon">✅</span>
+                        <div>
+                            <strong>Гарантия до 2 лет</strong>
+                            <p>На все виды работ и установленные запчасти.</p>
+                        </div>
+                    </li>
+                    <li class="about__feature">
+                        <span class="about__feature-icon">✅</span>
+                        <div>
+                            <strong>Свои и оригинальные запчасти</strong>
+                            <p>Подберём вариант под ваш бюджет, расскажем плюсы и минусы.</p>
+                        </div>
+                    </li>
+                </ul>
+
+                <a href="#booking" class="btn btn--primary btn--lg">Хочу честный ремонт</a>
+            </div>
+
+            <div class="about__visual">
+                <div class="about__card">
+                    <div class="about__card-img">🔧</div>
+                    <h3>Мастерская полного цикла</h3>
+                    <p>6 подъёмников, 4 поста кузовного ремонта, современное диагностическое оборудование.</p>
+                </div>
+                <div class="about__card">
+                    <div class="about__card-img">👨‍🔧</div>
+                    <h3>Опытные мастера</h3>
+                    <p>Каждый механик — с профильным образованием и стажем от 7 лет. Регулярно проходят обучение.</p>
+                </div>
+                <div class="about__card about__card--accent">
+                    <div class="about__card-img">🏆</div>
+                    <h3>Топ-3 сервиса Иркутска</h3>
+                    <p>По версии независимого портала «Автоотзыв» за 2024 год.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ОТЗЫВЫ -->
+    <section class="section reviews" id="reviews">
+        <div class="container">
+            <div class="section__header">
+                <span class="section__tag">// Отзывы клиентов</span>
+                <h2 class="section__title">Нам доверяют свои машины</h2>
+                <p class="section__subtitle">Реальные отзывы с Яндекс.Карт и 2ГИС</p>
+            </div>
+
+            <div class="reviews__slider" id="reviewsSlider">
+                <div class="reviews__track" id="reviewsTrack">
+                    <div class="review-card">
+                        <div class="review-card__stars">★★★★★</div>
+                        <p class="review-card__text">
+                            «Ремонтировал подвеску на Mazda CX-5. Сделали за день, всё показали и объяснили.
+                            Цена совпала с оговорённой. Рекомендую!»
+                        </p>
+                        <div class="review-card__author">
+                            <span class="review-card__avatar">А</span>
+                            <div>
+                                <strong>Алексей П.</strong>
+                                <span>Mazda CX-5, 2019</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="review-card">
+                        <div class="review-card__stars">★★★★★</div>
+                        <p class="review-card__text">
+                            «Первый сервис, где не попытались развести на деньги. Сказали, что можно пока не менять,
+                            хотя я был готов. Честность дорогого стоит.»
+                        </p>
+                        <div class="review-card__author">
+                            <span class="review-card__avatar">Е</span>
+                            <div>
+                                <strong>Екатерина С.</strong>
+                                <span>Kia Rio, 2021</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="review-card">
+                        <div class="review-card__stars">★★★★★</div>
+                        <p class="review-card__text">
+                            «Заправлял кондиционер, заодно проверили всю электрику. Мастера вежливые, кофе налили.
+                            Ценник адекватный. Приеду ещё.»
+                        </p>
+                        <div class="review-card__author">
+                            <span class="review-card__avatar">Д</span>
+                            <div>
+                                <strong>Дмитрий К.</strong>
+                                <span>Toyota Camry, 2017</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="review-card">
+                        <div class="review-card__stars">★★★★★</div>
+                        <p class="review-card__text">
+                            «Капиталил двигатель на Ниве. Работали неделю, каждый день отзванивались.
+                            Двигатель теперь работает лучше, чем с завода. Гарантию дали 2 года.»
+                        </p>
+                        <div class="review-card__author">
+                            <span class="review-card__avatar">И</span>
+                            <div>
+                                <strong>Игорь В.</strong>
+                                <span>Lada Niva, 2015</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <button class="reviews__btn reviews__btn--prev" id="reviewPrev" aria-label="Предыдущий отзыв">←</button>
+                <button class="reviews__btn reviews__btn--next" id="reviewNext" aria-label="Следующий отзыв">→</button>
+            </div>
+
+            <div class="reviews__dots" id="reviewsDots"></div>
+        </div>
+    </section>
+
+    <!-- КОНТАКТЫ И ЗАПИСЬ -->
+    <section class="section contacts" id="contacts">
+        <div class="container contacts__inner">
+            <div class="contacts__info">
+                <span class="section__tag">// Контакты</span>
+                <h2 class="section__title">Приезжайте в гости</h2>
+
+                <div class="contacts__list">
+                    <div class="contact-item">
+                        <span class="contact-item__icon">📍</span>
+                        <div>
+                            <strong>Адрес</strong>
+                            <p>г. Иркутск, ул. Трактовая, 23/4</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-item__icon">🕐</span>
+                        <div>
+                            <strong>Режим работы</strong>
+                            <p>Пн–Сб: 9:00 – 20:00<br>Вс: 10:00 – 18:00</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-item__icon">📞</span>
+                        <div>
+                            <strong>Телефон</strong>
+                            <a href="tel:+73952777777" class="contact-link">+7 (3952) 77-77-77</a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-item__icon">✉️</span>
+                        <div>
+                            <strong>Email</strong>
+                            <a href="mailto:info@svoimirukami38.ru" class="contact-link">info@svoimirukami38.ru</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contacts__socials">
+                    <a href="#" class="social-link" aria-label="Telegram">📱</a>
+                    <a href="#" class="social-link" aria-label="WhatsApp">💬</a>
+                    <a href="#" class="social-link" aria-label="VK">🔵</a>
+                    <a href="#" class="social-link" aria-label="YouTube">▶️</a>
+                </div>
+            </div>
+
+            <div class="contacts__form-wrapper" id="booking">
+                <form class="booking-form" id="bookingForm">
+                    <h3 class="booking-form__title">Запись на ремонт</h3>
+                    <p class="booking-form__subtitle">Оставьте заявку — перезвоним за 10 минут</p>
+
+                    <div class="form-group">
+                        <label for="name" class="form-label">Ваше имя *</label>
+                        <input type="text" id="name" name="name" class="form-input" placeholder="Иван" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone" class="form-label">Телефон *</label>
+                        <input type="tel" id="phone" name="phone" class="form-input" placeholder="+7 (___) ___-__-__" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="car" class="form-label">Автомобиль</label>
+                        <input type="text" id="car" name="car" class="form-input" placeholder="Марка, модель, год">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="service" class="form-label">Услуга</label>
+                        <select id="service" name="service" class="form-input">
+                            <option value="">Выберите услугу</option>
+                            <option value="diagnostics">Диагностика</option>
+                            <option value="engine">Ремонт двигателя</option>
+                            <option value="chassis">Ходовая часть</option>
+                            <option value="electric">Электрика</option>
+                            <option value="ac">Кондиционер</option>
+                            <option value="to">ТО и расходники</option>
+                            <option value="other">Другое</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="comment" class="form-label">Комментарий</label>
+                        <textarea id="comment" name="comment" class="form-input form-textarea" rows="3" placeholder="Опишите проблему..."></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn--primary btn--lg btn--full">Отправить заявку</button>
+                    <p class="form-agreement">Нажимая кнопку, вы соглашаетесь с <a href="#">политикой конфиденциальности</a></p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ФУТЕР -->
+    <footer class="footer">
+        <div class="container footer__inner">
+            <div class="footer__logo">
+                <img src="./logo.jpg" alt="Логотип на Урожайной" class="footer__logo-img">
+                <span>Сервис на Урожайной</span>
+            </div>
+            <p class="footer__copyright">© 2024 Автосервис «Сервси на Урожайной» · Иркутск</p>
+            <p class="footer__made">Сделано с 🧡 и прямыми руками</p>
+        </div>
+    </footer>
+
+    <!-- КНОПКА НАВЕРХ -->
+    <button class="scroll-top" id="scrollTop" aria-label="Наверх">↑</button>
+
+    <!-- МОДАЛКА УСПЕХА -->
+    <div class="modal" id="successModal">
+        <div class="modal__overlay" id="modalOverlay"></div>
+        <div class="modal__content">
+            <div class="modal__icon">🎉</div>
+            <h3 class="modal__title">Заявка отправлена!</h3>
+            <p class="modal__text">Мы перезвоним вам в течение 10 минут в рабочее время.</p>
+            <button class="btn btn--primary" id="modalClose">Отлично</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
